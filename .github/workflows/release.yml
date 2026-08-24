@@ -1,4 +1,4 @@
-﻿name: Release
+name: Release
 
 # Best practice 2026: Trigger on GitHub Release "published" event.
 # This is more secure than pushing tags directly because:
@@ -80,7 +80,7 @@ jobs:
 
       # Optional but recommended in 2026: Generate SLSA-style provenance
       - name: Generate artifact attestation
-        uses: actions/attest@109298582bf81ad578b4e72f0f0893b095a4a135
+        uses: actions/attest@73ab4386a5094f406a9291405fdd77345ce9702c
         with:
           subject-path: dist/${{ matrix.artifact }}
 
